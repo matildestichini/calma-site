@@ -1,4 +1,4 @@
-# Fonte única dos serviços do site (menu v13, 29 out 2026: descrições da Carla, sem pó sereia, remoção de gelish 15 min).  1 nov: verniz normal 300 MZN. 9 nov: relaxante localizada 30 min 1.800 (substitui relaxante 30 e ombros/costas/cabeça), Brilho natural passa a Spa facial.
+# Fonte única dos serviços do site (menu v13, 29 out 2026: descrições da Carla, sem pó sereia, remoção de gelish 15 min).  1 nov: verniz normal 300 MZN. 9 nov: relaxante localizada 30 min 1.800 (substitui relaxante 30 e ombros/costas/cabeça), Brilho natural passa a Spa facial. 8 dez: cutilagem e limagem 20 min 300 MZN (Mãos e pés).
 # Cada serviço: id, nome (pt, en), descrição (pt, en), opções [(id, duração min, preço MZN)],
 # quem executa (A=Angélica, C=Cardósia, F=Florência, P=Percília; None = complemento, não restringe),
 # extras: pro=2 (duas profissionais), unit='nail' (preço por unha), addon=True, note (pt, en)
@@ -54,6 +54,7 @@ CATS = [
   'itens': [
    {'id': 'mani', 'nome': ('Manicure', 'Manicure'), 'desc': ('Unhas limadas, cutículas tratadas e hidratação.', 'Shaping, cuticle care and hydration.'), 'opts': [('mani', 45, 800)], 'who': AC},
    {'id': 'pedi', 'nome': ('Pedicure', 'Pedicure'), 'desc': ('Banho de pés, cutículas, calosidades e hidratação.', 'Foot soak, cuticles, hard skin and hydration.'), 'opts': [('pedi', 60, 1100)], 'who': ACF},
+   {'id': 'cuti', 'nome': ('Cutilagem e limagem', 'Cuticle care and filing'), 'desc': ('Cutículas tratadas e unhas limadas, sem verniz.', 'Cuticle care and nail shaping, no polish.'), 'opts': [('cuti', 20, 300)], 'who': AC},
   ]},
  {'id': 'gel', 'nome': ('Unhas', 'Nails'), 'foto': 'cat-gel.jpg',
   'intro': ('Verniz, gelish, gel e nail art. O gelish e o gel já incluem a manicure ou a pedicure. Se tiver gelish ou gel nas unhas, junte a remoção para reservarmos o tempo certo.', 'Polish, gel polish, gel nails and nail art. Gel polish and gel nails already include a manicure or pedicure. If you are wearing gel polish or gel nails, add removal so we can book the right amount of time.'),
